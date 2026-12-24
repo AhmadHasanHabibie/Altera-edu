@@ -1,0 +1,8 @@
+﻿# Konfigurasi lokal Android ALTERA (jangan commit nilai privat).
+# Salin nilai ini ke android/local.properties.
+#
+# Gemini API key (dari https://aistudio.google.com/apikey)
+# GEMINI_API_KEY=isi_api_key_kamu
+#
+# (Opsional) model default
+# GEMINI_MODEL=gemini-2.5-flash

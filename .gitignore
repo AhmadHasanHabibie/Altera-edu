@@ -1,0 +1,41 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Android
+android/.gradle/
+android/local.properties
+android/.idea/
+android/**/build/
+android/*.iml
+android/captures/
+android/.externalNativeBuild/
+android/.cxx/
+
+# Keystore (jangan commit)
+*.jks
+*.keystore
+android/keystore.properties
+
+# Env / secrets
+.env
+*.env.local
+backend/.env
+
+# Logs
+*.log
+
+# Cache Kotlin
+android/.kotlin/
+
+# Output installer
+*.apk
+*.aab
+
+# Skrip sementara
+_fix*.py
